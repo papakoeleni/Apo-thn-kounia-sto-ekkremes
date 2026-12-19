@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Αποστολή Εκκρεμές — Φυσική Β' Γυμνασίου</title>
+  <title>Αποστολή Εκκρεμές — Φυσική Γ' Γυμνασίου</title>
   <style>
     /* ========================
        DESIGN TOKENS & THEMES
@@ -1055,7 +1055,7 @@
   </main>
 
   <footer>
-    Αποστολή Εκκρεμές · Διαδραστικό Παιχνίδι Φυσικής Β' Γυμνασίου · Αυτόνομο Single-File HTML (λειτουργεί πλήρως offline)
+    Αποστολή Εκκρεμές · Διαδραστικό Παιχνίδι Φυσικής Γ' Γυμνασίου · Αυτόνομο Single-File HTML (λειτουργεί πλήρως offline)
   </footer>
 
   <!-- ========================
@@ -2275,7 +2275,7 @@
         const onQuiz = !$('viewQuiz').classList.contains('hidden');
         const text = onQuiz
           ? `${q.title}. ${q.stem}. ` + q.choices.map(c => `Επιλογή ${c.key}: ${c.text}`).join('. ')
-          : 'Αποστολή Εκκρεμές. Παιχνίδι Φυσικής Β Γυμνασίου. Επιλέξτε τρόπο παιχνιδιού και πατήστε Έναρξη Αποστολής.';
+          : 'Αποστολή Εκκρεμές. Παιχνίδι Φυσικής Γ Γυμνασίου. Επιλέξτε τρόπο παιχνιδιού και πατήστε Έναρξη Αποστολής.';
         const utt = new SpeechSynthesisUtterance(text);
         utt.lang = 'el-GR';
         utt.rate = 0.95;
